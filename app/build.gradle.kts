@@ -16,7 +16,9 @@ android {
         versionName = "1.0"
     }
 
-    buildFeatures {
+    buildFeatures {    implementation("io.coil-kt:coil-compose:2.5.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+    
         compose = true
     }
 }
